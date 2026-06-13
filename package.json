@@ -1,0 +1,18 @@
+{
+  "name": "hashtree",
+  "version": "1.0.0",
+  "description": "HashTree Android App",
+  "scripts": {
+    "build": "echo no-build"
+  },
+  "dependencies": {
+    "@capacitor/android": "^6.0.0",
+    "@capacitor/app": "^6.0.0",
+    "@capacitor/core": "^6.0.0",
+    "@capacitor/status-bar": "^6.0.0"
+  },
+  "devDependencies": {
+    "@capacitor/assets": "^3.0.0",
+    "@capacitor/cli": "^6.0.0"
+  }
+}

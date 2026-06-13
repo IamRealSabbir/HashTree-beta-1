@@ -1,0 +1,15 @@
+{
+  "appId": "com.hashtree.app",
+  "appName": "HashTree",
+  "webDir": "www",
+  "android": {
+    "backgroundColor": "#f6f2ea"
+  },
+  "plugins": {
+    "StatusBar": {
+      "overlaysWebView": false,
+      "style": "LIGHT",
+      "backgroundColor": "#f6f2ea"
+    }
+  }
+}
